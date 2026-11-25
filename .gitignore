@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Ruserdata
+*.log
+*~
+.DS_Store
